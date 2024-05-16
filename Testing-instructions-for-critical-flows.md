@@ -6,7 +6,7 @@
 2. Go to Plugins > Installed Plugins
 3. Click on the activate link
 4. Verify that there are no activation errors or conflicts with other plugins.
-5. Check that the relevant plugin information appears, i.e. Descriptions, Version, and Support links.
+5. Check that the relevant plugin information appears, i.e. Descriptions, Version.
 
 
 **Expected Result:**
